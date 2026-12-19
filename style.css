@@ -3501,3 +3501,28 @@ body.cs-lawand .cl-stat__num { font-size: var(--t-number); }
 body.cs-lawand .cl-live__title { font-size: 24px; }
 body.cs-lawand .cl-stat__label { font-size: var(--t-body); }
 body.cs-lawand p.eyebrow, body.cs-lawand .cl-section--dark p.eyebrow { font-size: var(--t-tiny); }
+
+/* LAWAND: contrast fixes (WCAG AA) */
+body.cs-lawand .cl-results li { background: #3a5f8c; }
+body.cs-lawand .cl-section--dark .eyebrow { color: #fdfcfa; }
+
+/* LAWAND: inner spacing on a 4/8 grid */
+body.cs-lawand .cl-hero__title, body.cs-lawand .cl-hero p { margin-bottom: 24px; }
+body.cs-lawand .cl-meta dt { margin-bottom: 8px; }
+body.cs-lawand figcaption { margin-top: 8px; }
+body.cs-lawand .cl-tag { margin-bottom: 8px; }
+body.cs-lawand .cl-old__row { gap: 24px; }
+body.cs-lawand img { border-radius: 12px; }
+body.cs-lawand .cl-mock img, body.cs-lawand .cl-mock__screen img { border-radius: 0; }
+body.cs-lawand .cl-mock__browser { border-radius: 16px; }
+body.cs-lawand .cl-opts li { padding: 16px 0; }
+body.cs-lawand main ul:not([class]), body.cs-lawand .cl-also ul, body.cs-lawand .cl-learn ul { padding-left: 24px; }
+body.cs-lawand em { padding: 0 4px; border-radius: 4px; }
+body.cs-lawand .cl-req__list li { padding-top: 16px; padding-bottom: 16px; }
+body.cs-lawand .cl-learn p { margin-bottom: 24px; }
+@media (max-width: 900px) {
+  body.cs-lawand .cl-meta { padding: 8px 24px; }
+  body.cs-lawand .cl-meta > div { padding-top: 16px; padding-bottom: 16px; }
+  body.cs-lawand .cl-meta > div:nth-child(even) { padding-left: 16px; }
+  body.cs-lawand .cl-results li { padding: 8px 16px; }
+}
