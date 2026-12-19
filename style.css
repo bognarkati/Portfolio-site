@@ -3457,3 +3457,17 @@ body.cs-lawand .cl-story strong { color: var(--ink); font-weight: 700; }
   .cl-opts .cl-arr { transform: rotate(90deg); margin: 2px 0; }
 }
 .cl-decision__text p { max-width: 70ch; }
+/* Meta: card with five columns (option A) */
+.cl-meta { grid-template-columns: repeat(5, 1fr); justify-content: stretch; gap: 0; border: 0; padding: 24px 0; background: #fff; border-radius: 16px; box-shadow: 0 8px 30px rgba(34, 34, 34, 0.07); }
+.cl-meta > div { padding: 0 24px; border-left: 1px solid var(--line); }
+.cl-meta > div:first-child { border-left: 0; }
+.cl-meta dt { text-transform: none; letter-spacing: 0; font-size: 14px; margin-bottom: 6px; }
+.cl-meta dd { font-weight: 600; }
+@media (max-width: 900px) {
+  .cl-meta { grid-template-columns: 1fr 1fr; padding: 8px 20px; }
+  .cl-meta > div { padding: 14px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .cl-meta > div:nth-child(-n+2) { border-top: 0; }
+  .cl-meta > div:nth-child(even) { padding-left: 16px; }
+  .cl-meta > div:last-child { grid-column: 1 / -1; padding-left: 0; }
+}
+.cl-meta dd { text-wrap: balance; }
