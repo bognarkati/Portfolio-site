@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAWAND — Case Study · Bognár Kati</title>
+  <meta name="description" content="LAWAND: UX audit and live fixes for an environmental engineering firm's website. Case study by Bognár Kati." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kreon:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="cs-lawand">
+
+  <!-- ===== Navigáció ===== -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="index.html">Bognár Kati</a>
+      <nav class="nav__links">
+        <a href="index.html#work">Case Studies</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="nav__hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== 1. Hero + meta ===== -->
+  <section class="cl-hero">
+    <div class="cl-wrap">
+      <p class="eyebrow">LAWAND · Client project</p>
+      <h1 class="cl-hero__title">From audit to live fixes</h1>
+
+      <dl class="cl-meta">
+        <div><dt>Project</dt><dd>UX audit and website fixes</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Industry</dt><dd>Environmental engineering</dd></div>
+        <div><dt>Tools</dt><dd>WordPress, Figma, CSS</dd></div>
+      </dl>
+
+      <div class="cl-live">
+        <p class="cl-live__label">See it live</p>
+        <ul class="cl-live__links">
+          <li><a href="https://lawand.hu/en_gb/" target="_blank" rel="noopener">Home</a></li>
+          <li><a href="https://lawand.hu/en_gb/about-ourselves/" target="_blank" rel="noopener">About</a></li>
+          <li><a href="https://lawand.hu/en_gb/our-services/" target="_blank" rel="noopener">Services</a></li>
+          <li><a href="https://lawand.hu/en_gb/request-for-contact/" target="_blank" rel="noopener">Contact</a></li>
+          <li><a href="https://lawand.hu/en_gb/career/" target="_blank" rel="noopener">Career</a></li>
+        </ul>
+        <p class="cl-live__note">Two pages, Szakterületeink and Galéria, are kept in their original state for grant reasons and weren't part of this work.</p>
+      </div>
+
+      <div class="cl-ba cl-ba--hero" data-ba>
+        <img class="cl-ba__after" src="images/lawand/home-after.jpg" alt="LAWAND homepage after the fixes" data-ph="images/lawand/home-after.jpg" />
+        <div class="cl-ba__before">
+          <img src="images/lawand/home-before.jpg" alt="LAWAND homepage before the fixes" data-ph="images/lawand/home-before.jpg" />
+        </div>
+        <span class="cl-ba__tag cl-ba__tag--before">Before</span>
+        <span class="cl-ba__tag cl-ba__tag--after">After</span>
+        <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
+        <span class="cl-ba__handle" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2. Client / Goal ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap cl-two">
+      <div class="cl-two__item">
+        <p class="eyebrow">Our client</p>
+        <p class="cl-lead">LAWAND, a Hungarian environmental engineering firm that works mostly for companies.</p>
+      </div>
+      <div class="cl-two__item">
+        <p class="eyebrow">Key goal</p>
+        <p class="cl-lead">Turn an inconsistent website into one clear system, without rebuilding it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. Problem in numbers ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">The problem</p>
+      <h2>The problem in numbers</h2>
+      <div class="cl-stats">
+        <div class="cl-stat"><span class="cl-stat__num">6</span><span class="cl-stat__label">button styles</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">4</span><span class="cl-stat__label">heading sizes</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">70–140 px</span><span class="cl-stat__label">gaps between sections, at random</span></div>
+      </div>
+      <p class="cl-caption">On the contact page, the email address was the smallest thing on the screen.</p>
+    </div>
+  </section>
+
+  <!-- ===== 4. Whose needs mattered ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Context</p>
+      <h2>Whose needs mattered</h2>
+      <div class="cl-cards">
+        <div class="cl-card">
+          <h3>The client</h3>
+          <p>One consistent site that still feels like theirs.</p>
+        </div>
+        <div class="cl-card">
+          <h3>Visitors</h3>
+          <p>See what LAWAND does and how to reach them, fast.</p>
+        </div>
+        <div class="cl-card">
+          <h3>The grant</h3>
+          <p>The site was grant-funded, so the pages it delivered had to stay.</p>
+        </div>
+        <div class="cl-card">
+          <h3>Whoever edits it next</h3>
+          <p>There's no developer at the company. Texts and images must be editable without touching code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. Requests ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">The brief</p>
+      <h2>A few of 124 requests</h2>
+      <ul class="cl-chips">
+        <li>Less glare from the white background</li>
+        <li>A cleaner, more minimal look</li>
+        <li>Logo colours kept exactly as they are</li>
+        <li>A homepage photo that changes with the seasons</li>
+        <li>An English version of the whole site</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 6. Process ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Process</p>
+      <h2>How I worked</h2>
+      <ol class="cl-steps">
+        <li><span class="cl-steps__num">01</span><h3>Audit</h3><p>Reviewed every page against Nielsen's 10 usability heuristics, on desktop and mobile, and listed what got in the visitor's way.</p></li>
+        <li><span class="cl-steps__num">02</span><h3>System</h3><p>Set colours, type, buttons and spacing once, for the whole site.</p></li>
+        <li><span class="cl-steps__num">03</span><h3>Test live</h3><p>Tried every change on the live site in the browser before saving anything.</p></li>
+        <li><span class="cl-steps__num">04</span><h3>Page by page</h3><p>One page per round, saved only when finished, checked at 8 screen widths.</p></li>
+        <li><span class="cl-steps__num">05</span><h3>Handover</h3><p>Wrote down every trap, so the site runs without me.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 7. System ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">Design system</p>
+      <h2>The system</h2>
+
+      <div class="cl-sys">
+        <div class="cl-sys__text">
+          <h3>Colours, and what they're for</h3>
+          <p>The client's notes suggested light brown. On large areas it felt heavy, so I offered the blue from the logo instead. It gives the same calm without weighing the page down.</p>
+        </div>
+        <ul class="cl-swatches">
+          <li><span class="cl-swatch" style="background:#3B6C4A"></span><strong>Green #3B6C4A</strong><span>Actions only: buttons, links</span></li>
+          <li><span class="cl-swatch" style="background:#5277A5"></span><strong>Dark blue #5277A5</strong><span>Highlighted tiles, like the contact details</span></li>
+          <li><span class="cl-swatch" style="background:#EFF4F9"></span><strong>Light blue #EFF4F9</strong><span>Cards and bands</span></li>
+          <li><span class="cl-swatch" style="background:#FDFCFA"></span><strong>Off-white #FDFCFA</strong><span>Background, without the glare</span></li>
+          <li><span class="cl-swatch" style="background:#222222"></span><strong>Near-black #222222</strong><span>Text</span></li>
+        </ul>
+      </div>
+
+      <div class="cl-sys">
+        <div class="cl-sys__text">
+          <h3>Type</h3>
+          <p>Two heading sizes, 36 and 30 px. Body text 18 px. Everything left-aligned, headings too.</p>
+        </div>
+        <div class="cl-type">
+          <p class="cl-type__h1">Heading 36</p>
+          <p class="cl-type__h2">Section heading 30</p>
+          <p class="cl-type__body">Body text 18 px, line height 1.6, left-aligned.</p>
+        </div>
+      </div>
+
+      <div class="cl-sys">
+        <div class="cl-sys__text">
+          <h3>Buttons</h3>
+          <p>Three levels, one colour. All 48 px tall, 12 px corners, no arrows. Contrast meets WCAG AA.</p>
+        </div>
+        <div class="cl-btns">
+          <div><span class="cl-btn cl-btn--primary">Request a quote</span><small>Primary: filled green, at most one per section</small></div>
+          <div><span class="cl-btn cl-btn--secondary">About us</span><small>Secondary: green outline</small></div>
+          <div><span class="cl-btn cl-btn--tertiary">Details</span><small>Tertiary: text link</small></div>
+        </div>
+      </div>
+
+      <div class="cl-sys">
+        <div class="cl-sys__text">
+          <h3>Spacing</h3>
+          <p>100 px between sections, 48 px on mobile. Set in one place, used on every page.</p>
+        </div>
+        <div class="cl-space">
+          <div class="cl-space__row"><span class="cl-space__bar" style="width:100px"></span>100 px desktop</div>
+          <div class="cl-space__row"><span class="cl-space__bar" style="width:48px"></span>48 px mobile</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. Options ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Iteration</p>
+      <h2>Options before decisions</h2>
+      <p class="cl-intro">Most layout changes started with 2–4 options, tried on the live page. The client picked, I built.</p>
+      <ul class="cl-options">
+        <li><strong>Company in numbers:</strong> 3 options → a compact light blue band</li>
+        <li><strong>Contact details:</strong> 4 options → a dark blue panel → three tiles</li>
+        <li><strong>About us header image:</strong> 3 heights → a wide 2.4:1 crop</li>
+        <li><strong>Numbers on mobile:</strong> 2 layouts → two columns, the longest label on its own row</li>
+      </ul>
+      <div class="cl-figure">
+        <img src="images/lawand/options-contact.jpg" alt="Contact details: the options shown to the client, the chosen one highlighted" data-ph="images/lawand/options-contact.jpg" />
+      </div>
+      <p class="cl-caption">The contact details took three rounds. The panel looked fine as a mockup, but on the live page the three details filled only a third of it.</p>
+    </div>
+  </section>
+
+  <!-- ===== 9. Key decisions ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">Decisions</p>
+      <h2>Key decisions</h2>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>One button system</h3>
+          <p>Six button styles became three levels. When every button looks equally important, the visitor can't tell what to click first.</p>
+        </div>
+        <div class="cl-ba" data-ba>
+          <img class="cl-ba__after" src="images/lawand/buttons-after.jpg" alt="Buttons after" data-ph="images/lawand/buttons-after.jpg" />
+          <div class="cl-ba__before"><img src="images/lawand/buttons-before.jpg" alt="Buttons before" data-ph="images/lawand/buttons-before.jpg" /></div>
+          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
+          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
+          <span class="cl-ba__handle" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>Company in numbers</h3>
+          <p>A tall brown band became a compact light one, left-aligned like the rest of the site. 370 → 311 px on desktop, 482 → 271 px on mobile.</p>
+        </div>
+        <div class="cl-ba" data-ba>
+          <img class="cl-ba__after" src="images/lawand/numbers-after.jpg" alt="Company in numbers after" data-ph="images/lawand/numbers-after.jpg" />
+          <div class="cl-ba__before"><img src="images/lawand/numbers-before.jpg" alt="Company in numbers before" data-ph="images/lawand/numbers-before.jpg" /></div>
+          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
+          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
+          <span class="cl-ba__handle" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>Contact details first</h3>
+          <p>The email and phone number used to be the smallest things in their own cards. Now the label is small, the value is big, and there's a copy button next to it.</p>
+        </div>
+        <div class="cl-ba" data-ba>
+          <img class="cl-ba__after" src="images/lawand/contact-after.jpg" alt="Contact page after" data-ph="images/lawand/contact-after.jpg" />
+          <div class="cl-ba__before"><img src="images/lawand/contact-before.jpg" alt="Contact page before" data-ph="images/lawand/contact-before.jpg" /></div>
+          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
+          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
+          <span class="cl-ba__handle" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>A seasonal photo that runs itself</h3>
+          <p>The client wanted the homepage photo to follow the seasons. A small script switches it by month inside a fixed 3:2 frame, so the page never jumps and nobody has to touch it.</p>
+        </div>
+        <div class="cl-figure">
+          <img src="images/lawand/seasons.jpg" alt="The four seasonal homepage photos" data-ph="images/lawand/seasons.jpg" />
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>Editable, not just fixed</h3>
+          <p>My first fixes were custom HTML: quick and precise, but only editable in code. In the second round I moved the text into native WordPress blocks. It looks pixel-identical, and the client can now edit it.</p>
+        </div>
+        <div class="cl-figure">
+          <img src="images/lawand/editor.jpg" alt="The WordPress editor: custom HTML versus native blocks" data-ph="images/lawand/editor.jpg" />
+        </div>
+      </article>
+
+      <div class="cl-also">
+        <h3>Also done</h3>
+        <ul>
+          <li>One form instead of two: every "Request a quote" button now leads to the contact form, in both languages</li>
+          <li>English version rewritten by hand, replacing the machine translation</li>
+          <li>19 new photos on the Services page, each with a documented source</li>
+          <li>The logo cleaned up: same shapes and colours, smoother lines and better type. I didn't design it, I improved it.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10. Their call ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Honest notes</p>
+      <h2>Their call, not mine</h2>
+      <p class="cl-intro">It's their site, so these went their way. I'd still choose differently:</p>
+      <ul class="cl-list">
+        <li><strong>The blue line under every heading.</strong> It's a template look. The pages would be calmer without it.</li>
+        <li><strong>Twelve FAQ questions on the contact page.</strong> Half would be enough.</li>
+        <li><strong>"130 kinds of services."</strong> A number like that is hard for a visitor to picture.</li>
+        <li><strong>The spring photo.</strong> It's a flower close-up, the other three seasons are wide landscapes, so the set doesn't quite match.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 11. Results ===== -->
+  <section class="cl-section cl-section--dark">
+    <div class="cl-wrap">
+      <p class="eyebrow">Outcome</p>
+      <h2>Results</h2>
+      <div class="cl-stats">
+        <div class="cl-stat"><span class="cl-stat__num">124</span><span class="cl-stat__label">requests handled</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">2</span><span class="cl-stat__label">languages</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">0</span><span class="cl-stat__label">orphan lines, checked at 8 screen widths</span></div>
+      </div>
+      <ul class="cl-results">
+        <li>6 button styles → 3 levels</li>
+        <li>4 heading sizes → 2</li>
+        <li>70–140 px spacing → one 100 px rhythm</li>
+        <li>Every button and text meets WCAG AA contrast</li>
+        <li>2 forms → 1</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 12–13. Learnings + hindsight ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap cl-reflect">
+      <div>
+        <p class="eyebrow">Reflection</p>
+        <h2>Key learnings</h2>
+        <div class="cl-learn">
+          <p><strong>Consistency beats new ideas.</strong> This wasn't a redesign. Most of the work was one button system, one spacing rule, one way of doing things on every page.</p>
+          <p><strong>Constraints are part of the brief.</strong> The grant, the missing admin access and the empty developer seat after handover shaped the result more than my own taste did.</p>
+          <p><strong>Test on the real thing.</strong> Mockups lie a little. The live page, at eight screen widths, showed problems no mockup did.</p>
+          <p><strong>Fixing isn't faster than building.</strong> I expected an existing site to mean less work. It doesn't, necessarily. Untangling someone else's code while the site stays live can take as long as starting fresh, or longer. The speed depends on what's under the surface, not on how much is already there.</p>
+        </div>
+      </div>
+      <div class="cl-hindsight">
+        <h2>In hindsight</h2>
+        <p>I thought that with an audit in hand, the fixes would be obvious. They weren't. The audit showed what was wrong with the site, but not what the client wanted from it.</p>
+        <p>Next time I'd start with a proper kickoff conversation, as if we were building from scratch: their wishes, their expectations, their requests. A lot of what we did in the end wasn't in the audit at all, like informal address across the whole site, new photos and a cleaned-up logo. With that conversation first, we could have built the site they wanted right from the start.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Case study nav ===== -->
+  <div class="container cs-nav-wrap">
+    <nav class="cs-nav">
+      <a class="text-link" href="index.html">← Back to all projects</a>
+      <a class="cs-nav__next" href="case-study-square-one.html">Next project: Square 1 →</a>
+    </nav>
+  </div>
+
+  <!-- Mobil navigáció overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu__close" id="mobile-menu-close" aria-label="Menü bezárása"></button>
+    <a href="index.html#work">Case Studies</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <script src="placeholder.js"></script>
+  <script>
+    /* Előtte-utána csúszka: a range input állítja a "before" réteg szélességét */
+    document.querySelectorAll('[data-ba]').forEach(function (ba) {
+      var range = ba.querySelector('.cl-ba__range');
+      function set(v) { ba.style.setProperty('--pos', v + '%'); }
+      range.addEventListener('input', function () { set(range.value); });
+      set(range.value);
+    });
+  </script>
+</body>
+</html>
