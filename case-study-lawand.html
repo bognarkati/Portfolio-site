@@ -38,16 +38,10 @@
       <h1 class="cl-hero__title">From audit to live fixes</h1>
       <p class="cl-hero__sub">I audited an environmental engineering firm's website, then fixed it on the live site, without rebuilding it.</p>
 
-      <div class="cl-ba cl-ba--hero" data-ba style="--ar: 1575 / 702">
-        <img class="cl-ba__after" src="images/lawand/home-after.jpg" alt="LAWAND homepage after the fixes" data-ph="images/lawand/home-after.jpg" />
-        <div class="cl-ba__before">
-          <img src="images/lawand/home-before.jpg" alt="LAWAND homepage before the fixes" data-ph="images/lawand/home-before.jpg" />
+      <div class="cl-pair cl-pair--hero">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/home-before.jpg" alt="LAWAND homepage before the fixes" data-ph="images/lawand/home-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/home-after.jpg" alt="LAWAND homepage after the fixes" data-ph="images/lawand/home-after.jpg" /></figure>
         </div>
-        <span class="cl-ba__tag cl-ba__tag--before">Before</span>
-        <span class="cl-ba__tag cl-ba__tag--after">After</span>
-        <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
-        <span class="cl-ba__handle" aria-hidden="true"></span>
-      </div>
 
       <dl class="cl-meta">
         <div><dt>Project</dt><dd>UX audit and website fixes</dd></div>
@@ -273,12 +267,9 @@
           <h3>One button system</h3>
           <p>Six button styles became three levels. When every button looks equally important, the visitor can't tell what to click first.</p>
         </div>
-        <div class="cl-ba" data-ba style="--ar: 700 / 159">
-          <img class="cl-ba__after" src="images/lawand/buttons-after.jpg" alt="Buttons after" data-ph="images/lawand/buttons-after.jpg" />
-          <div class="cl-ba__before"><img src="images/lawand/buttons-before.jpg" alt="Buttons before" data-ph="images/lawand/buttons-before.jpg" /></div>
-          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
-          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
-          <span class="cl-ba__handle" aria-hidden="true"></span>
+        <div class="cl-pair">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/buttons-before.jpg" alt="Buttons before" data-ph="images/lawand/buttons-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/buttons-after.jpg" alt="Buttons after" data-ph="images/lawand/buttons-after.jpg" /></figure>
         </div>
       </article>
 
@@ -287,12 +278,9 @@
           <h3>Company in numbers</h3>
           <p>A tall brown band became a compact light one, left-aligned like the rest of the site. 370 → 311 px on desktop, 482 → 271 px on mobile.</p>
         </div>
-        <div class="cl-ba" data-ba style="--ar: 1385 / 413">
-          <img class="cl-ba__after" src="images/lawand/numbers-after.jpg" alt="Company in numbers after" data-ph="images/lawand/numbers-after.jpg" />
-          <div class="cl-ba__before"><img src="images/lawand/numbers-before.jpg" alt="Company in numbers before" data-ph="images/lawand/numbers-before.jpg" /></div>
-          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
-          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
-          <span class="cl-ba__handle" aria-hidden="true"></span>
+        <div class="cl-pair">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/numbers-before.jpg" alt="Company in numbers before" data-ph="images/lawand/numbers-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/numbers-after.jpg" alt="Company in numbers after" data-ph="images/lawand/numbers-after.jpg" /></figure>
         </div>
       </article>
 
@@ -301,12 +289,9 @@
           <h3>Contact details first</h3>
           <p>The email and phone number used to be the smallest things in their own cards. Now the label is small, the value is big, and there's a copy button next to it.</p>
         </div>
-        <div class="cl-ba" data-ba style="--ar: 986 / 454">
-          <img class="cl-ba__after" src="images/lawand/contact-after.jpg" alt="Contact page after" data-ph="images/lawand/contact-after.jpg" />
-          <div class="cl-ba__before"><img src="images/lawand/contact-before.jpg" alt="Contact page before" data-ph="images/lawand/contact-before.jpg" /></div>
-          <span class="cl-ba__tag cl-ba__tag--before">Before</span><span class="cl-ba__tag cl-ba__tag--after">After</span>
-          <input class="cl-ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
-          <span class="cl-ba__handle" aria-hidden="true"></span>
+        <div class="cl-pair">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/contact-before.jpg" alt="Contact page before" data-ph="images/lawand/contact-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/contact-after.jpg" alt="Contact page after" data-ph="images/lawand/contact-after.jpg" /></figure>
         </div>
       </article>
 
@@ -400,14 +385,5 @@
   </div>
 
   <script src="placeholder.js"></script>
-  <script>
-    /* Előtte-utána csúszka: a range input állítja a "before" réteg szélességét */
-    document.querySelectorAll('[data-ba]').forEach(function (ba) {
-      var range = ba.querySelector('.cl-ba__range');
-      function set(v) { ba.style.setProperty('--pos', v + '%'); }
-      range.addEventListener('input', function () { set(range.value); });
-      set(range.value);
-    });
-  </script>
 </body>
 </html>
