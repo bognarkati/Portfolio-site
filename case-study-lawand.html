@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LAWAND · Coming soon · Bognár Kati</title>
-  <meta name="robots" content="noindex" />
+  <title>LAWAND — Case Study · Bognár Kati</title>
+  <meta name="description" content="LAWAND: UX audit and live fixes for an environmental engineering firm's website. Case study by Bognár Kati." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kreon:wght@400;500&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="style.css?v=20261219" />
-  <style>
-    .soon { min-height: 70vh; display: flex; flex-direction: column; justify-content: center; max-width: 640px; margin: 0 auto; padding: 120px 24px 80px; }
-    .soon h1 { margin: 0 0 16px; }
-    .soon p { margin: 0 0 32px; }
-  </style>
 </head>
-<body>
+<body class="cs-lawand">
+
+  <!-- ===== Navigáció ===== -->
   <header class="nav">
     <div class="nav__inner">
       <a class="nav__logo" href="index.html">Bognár Kati</a>
@@ -21,12 +23,396 @@
         <a href="index.html#about">About</a>
         <a href="index.html#contact">Contact</a>
       </nav>
+      <button class="nav__hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </header>
-  <main class="soon">
-    <h1>LAWAND case&nbsp;study</h1>
-    <p>Coming soon.</p>
-    <a href="index.html#work">← Back to all projects</a>
-  </main>
+
+  <!-- ===== 1. Hero + meta ===== -->
+  <section class="cl-hero">
+    <div class="cl-wrap">
+      <p class="eyebrow">LAWAND · Client project</p>
+      <h1 class="cl-hero__title">From audit to live fixes</h1>
+      <p class="cl-hero__sub">I audited an environmental engineering firm's website, then fixed it on the live site, without rebuilding it.</p>
+
+      <div class="cl-mock">
+        <div class="cl-mock__browser">
+          <div class="cl-mock__bar"><span></span><span></span><span></span><em>lawand.hu</em></div>
+          <img src="images/lawand/home-after.jpg" alt="The LAWAND homepage after the fixes, desktop" data-ph="images/lawand/home-after.jpg" />
+        </div>
+        <div class="cl-mock__phone">
+          <div class="cl-mock__screen">
+            <img src="images/lawand/home-mobile-after.jpg" alt="The LAWAND homepage after the fixes, mobile" data-ph="images/lawand/home-mobile-after.jpg" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== 1b. Meta + élő linkek ===== -->
+  <section class="cl-metasec">
+    <div class="cl-wrap">
+      <dl class="cl-meta">
+        <div><dt>Project</dt><dd>UX audit and website fixes</dd></div>
+        <div><dt>Timeline</dt><dd>Sept to Dec 2026</dd></div>
+        <div><dt>Industry</dt><dd>Environmental engineering</dd></div>
+        <div><dt>Supervisor</dt><dd>Gordon Kristóf&nbsp;Dér</dd></div>
+        <div><dt>Tools</dt><dd>WordPress, Figma, CSS</dd></div>
+      </dl>
+
+      <div class="cl-live">
+        <div class="cl-live__head">
+          <h2 class="cl-live__title">See it live</h2>
+          <p class="cl-live__sub">The English version of the finished site, page by page.</p>
+        </div>
+        <ul class="cl-live__links">
+          <li><a href="https://lawand.hu/en_gb/" target="_blank" rel="noopener">Home <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://lawand.hu/en_gb/about-ourselves/" target="_blank" rel="noopener">About <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://lawand.hu/en_gb/our-services/" target="_blank" rel="noopener">Services <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://lawand.hu/en_gb/request-for-contact/" target="_blank" rel="noopener">Contact <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://lawand.hu/en_gb/career/" target="_blank" rel="noopener">Career <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p class="cl-live__note"><strong>Note:</strong> two pages, Szakterületeink and Galéria, are kept in their original state for grant reasons and weren't part of this work.</p>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ===== 2. Client / Goal ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap cl-two">
+      <div class="cl-two__item">
+        <p class="eyebrow">Our client</p>
+        <p class="cl-lead">LAWAND, a Hungarian environmental engineering firm that works mostly for companies.</p>
+      </div>
+      <div class="cl-two__item">
+        <p class="eyebrow">Key goal</p>
+        <p class="cl-lead">Turn an inconsistent website into one clear system, without rebuilding it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2b. Background ===== -->
+  <section class="cl-section cl-section--tight">
+    <div class="cl-wrap cl-story">
+      <p class="eyebrow">Background</p>
+      <h2>How I got here</h2>
+      <p>LAWAND got a new WordPress site through a grant programme. Another contractor built it from a template over the summer, and finished it in autumn 2026. It worked, but <strong>it wasn't what the client had asked for</strong>, and every page looked a little different.</p>
+      <p>My design mentor, Gordon Kristóf Dér, brought me in. <strong>First I wrote a UX audit of the site.</strong> It went to the original contractor, who fixed a few points, but the core problems stayed. <strong>So the fixes came to me</strong>, and I started on them at the end of October.</p>
+      <p><strong>Gordon stayed on as my supervisor</strong> the whole time, so whenever I got stuck or a decision felt too big, I had someone to check it with.</p>
+      <figure class="cl-old">
+        <div class="cl-old__row">
+          <img src="images/lawand/old-home.jpg" alt="The homepage as delivered" data-ph="images/lawand/old-home.jpg" />
+          <img src="images/lawand/old-about.jpg" alt="The About page as delivered" data-ph="images/lawand/old-about.jpg" />
+          <img src="images/lawand/old-contact.jpg" alt="The Contact page as delivered" data-ph="images/lawand/old-contact.jpg" />
+          <img src="images/lawand/old-career.jpg" alt="The Career page as delivered" data-ph="images/lawand/old-career.jpg" />
+        </div>
+        <figcaption>The site as I got it, autumn 2026: Home, About, Contact, Career.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 3. Audit ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">The audit</p>
+      <h2>What the audit found</h2>
+      <p class="cl-intro">I compared the live site with <strong>the client's own brief</strong>, then went through it against <strong>Nielsen's 10 usability heuristics</strong> and the <strong>WCAG 2.2 AA</strong> contrast rules, on desktop and mobile. Every finding had the same three parts: <strong>what was asked, what we see, what should change</strong>. Each one got a priority.</p>
+      <div class="cl-stats">
+        <div class="cl-stat"><span class="cl-stat__num">34</span><span class="cl-stat__label">findings, 17 of them high priority</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">13</span><span class="cl-stat__label">different font sizes on the homepage</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">≈ 9</span><span class="cl-stat__label">screens of scrolling on a homepage the brief asked to keep short</span></div>
+      </div>
+      <div class="cl-annot">
+        <figure class="cl-annot__img">
+          <img src="images/lawand/audit-home.jpg" alt="The homepage as delivered, with the four main audit findings marked" data-ph="images/lawand/audit-home.jpg" />
+          <span class="cl-marker cl-marker--pin" style="left:50%;top:79%">1</span><span class="cl-marker cl-marker--pin" style="left:50%;top:6%">2</span><span class="cl-marker cl-marker--pin" style="left:5%;top:71%">3</span><span class="cl-marker cl-marker--pin" style="left:5%;top:31%">4</span>
+        </figure>
+        <ol class="cl-annot__list">
+          <li class="cl-finding"><span class="cl-marker">1</span><div><h3>Not what they asked for</h3><p>The brief asked for a simple, minimal site. The template won: sections, menu items and statistics nobody had asked for.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">2</span><div><h3>No hierarchy</h3><p>The main heading was 40 px, the section headings 38 px. Some numbers were bigger than the title. Nothing told the eye where to start.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">3</span><div><h3>Buttons without a system</h3><p>No clear primary or secondary button. Colours, hover effects and arrows changed from button to button.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">4</span><div><h3>Hard to read</h3><p>Text placed straight on photos, pale grey on near-white, below the WCAG AA contrast ratio. On mobile, lines broke with a single word left alone.</p></div></li>
+        </ol>
+      </div>
+      <p class="cl-caption">And on the contact page, the email address was the smallest thing on the screen.</p>
+    </div>
+  </section>
+
+  <!-- ===== 4. Whose needs mattered ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Context</p>
+      <h2>Whose needs mattered</h2>
+      <div class="cl-needs">
+        <div class="cl-need">
+          <h3>The client</h3>
+          <p>One consistent site that still feels like theirs.</p>
+        </div>
+        <div class="cl-need">
+          <h3>Visitors</h3>
+          <p>See what LAWAND does and how to reach them, fast.</p>
+        </div>
+        <div class="cl-need">
+          <h3>The grant</h3>
+          <p>The site was grant-funded, so the pages it delivered had to stay.</p>
+        </div>
+        <div class="cl-need">
+          <h3>Whoever edits it next</h3>
+          <p>There's no developer at the company. Texts and images must be editable without touching code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. Requests ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap cl-req">
+      <div class="cl-req__head">
+        <p class="eyebrow">The brief</p>
+        <p class="cl-req__num">124</p>
+        <h2>requests, from two lists</h2>
+        <p class="cl-req__sub">My audit and the client's own notes. A few of them:</p>
+      </div>
+      <ol class="cl-req__list">
+        <li>Less glare from the white background</li>
+        <li>A cleaner, more minimal look</li>
+        <li>Logo colours kept exactly as they are</li>
+        <li>A homepage photo that changes with the seasons</li>
+        <li>An English version of the whole site</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 6. Process ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Process</p>
+      <h2>How I worked</h2>
+      <ol class="cl-steps">
+        <li><span class="cl-steps__num">01</span><h3>Audit</h3><p>Reviewed every page against Nielsen's 10 usability heuristics, on desktop and mobile, and listed what got in the visitor's way.</p></li>
+        <li><span class="cl-steps__num">02</span><h3>System first</h3><p>Before touching any page, agreed type, colours, accents and buttons with the client.</p></li>
+        <li><span class="cl-steps__num">03</span><h3>Test live</h3><p>Tried every change on the live page in the browser and measured it, before pasting it into WordPress.</p></li>
+        <li><span class="cl-steps__num">04</span><h3>Problem by problem</h3><p>Fixed one problem across every page, then moved on to the next, checking desktop and mobile each time.</p></li>
+        <li><span class="cl-steps__num">05</span><h3>Handover</h3><p>Nothing on the site needs upkeep or depends on me.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 7. System ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">Design system</p>
+      <h2>The system</h2>
+      <p class="cl-intro">The client asked for a minimal site. What they had was full of colours and buttons. <strong>So the design system was the first thing I agreed with them, before touching any page.</strong></p>
+
+      <div class="cl-sysgrid">
+        <div class="cl-systile cl-systile--wide">
+          <p class="cl-systile__big">Colours from nature, never pure white or black</p>
+          <p class="cl-systile__note">Every colour is mixed from the logo: the soil, the leaf and the water.</p>
+          <ul class="cl-dots">
+            <li><span style="background:#3b6c4a"></span><b>Leaf green</b><small>Actions</small></li>
+            <li><span style="background:#5277a5"></span><b>Water blue</b><small>Highlights</small></li>
+            <li><span style="background:#eff4f9"></span><b>Light water</b><small>Cards</small></li>
+            <li><span style="background:#fdfcfa"></span><b>Light soil</b><small>Background</small></li>
+            <li><span style="background:#222222"></span><b>Near-black</b><small>Text</small></li>
+          </ul>
+        </div>
+
+        <div class="cl-systile">
+          <p class="cl-systile__big">2 heading sizes</p>
+          <p class="cl-systile__note">Instead of 13 font sizes. Everything left-aligned.</p>
+          <div class="cl-type">
+            <p class="cl-type__h1">Heading 36</p>
+            <p class="cl-type__h2">Section 30</p>
+            <p class="cl-type__body">Body text 18</p>
+          </div>
+        </div>
+
+        <div class="cl-systile">
+          <p class="cl-systile__big">3 button levels, 1 colour</p>
+          <p class="cl-systile__note">Only one filled button per section. No arrows.</p>
+          <div class="cl-btns">
+            <span class="cl-btn cl-btn--primary">Primary</span>
+            <span class="cl-btn cl-btn--secondary">Secondary</span>
+            <span class="cl-btn cl-btn--tertiary">Tertiary</span>
+          </div>
+        </div>
+
+        <div class="cl-systile cl-systile--wide">
+          <p class="cl-systile__big">1 spacing rhythm</p>
+          <p class="cl-systile__note cl-systile__note--last">Gaps between sections used to be anywhere from 70 to 140 px. Now they are 100 px on desktop and 48 px on mobile, set in one place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. Options ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap">
+      <p class="eyebrow">Iteration</p>
+      <h2>Options before decisions</h2>
+      <p class="cl-intro">Where the direction wasn't obvious, I showed the client options on the live page, and they picked.</p>
+      <ol class="cl-opts">
+        <li><span class="cl-opts__label">Header</span><span class="cl-opts__q">With or without the forest photo behind it</span><svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg><strong class="cl-opts__a">The forest stayed</strong></li>
+        <li><span class="cl-opts__label">Services on the homepage</span><span class="cl-opts__q">One long list or two columns</span><svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg><strong class="cl-opts__a">Two columns, so all seven fit on one screen</strong></li>
+        <li><span class="cl-opts__label">Contact details</span><span class="cl-opts__q">Three big cards, then one dark blue panel</span><svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg><strong class="cl-opts__a">Three small tiles</strong></li>
+      </ol>
+      <p class="cl-caption">The contact details took three rounds. First I replaced the three big cards with one dark blue panel. The client found it too heavy, a large dark block, so I split it into three small tiles that take up as little space as possible.</p>
+    </div>
+  </section>
+
+  <!-- ===== 9. Key decisions ===== -->
+  <section class="cl-section cl-section--soft">
+    <div class="cl-wrap">
+      <p class="eyebrow">Decisions</p>
+      <h2>Key decisions</h2>
+
+      <article class="cl-decision cl-decision--wide">
+        <div class="cl-decision__text">
+          <h3>The homepage, before and after</h3>
+          <p>Same content, same photo slot, same menu. Calmer colours, one heading size per level, one green button, and a seasonal photo instead of a coloured frame.</p>
+        </div>
+        <div class="cl-pair">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/home-before.jpg" alt="LAWAND homepage before the fixes" data-ph="images/lawand/home-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/home-after.jpg" alt="LAWAND homepage after the fixes" data-ph="images/lawand/home-after.jpg" /></figure>
+        </div>
+      </article>
+
+      <article class="cl-decision cl-decision--wide">
+        <div class="cl-decision__text">
+          <h3>Shorter pages</h3>
+          <p>The homepage used to be <strong>almost 9 screens long</strong> on desktop, and the other pages were just as wordy. <strong>Now the homepage is about 5.</strong> The client had already cut the company introduction and wanted to keep the rest, so the long part now opens with a read more button. Everywhere else I made the blocks take less space, like the services in two columns and the numbers in one compact card.</p>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>One button system</h3>
+          <p>Six button styles became three levels. When every button looks equally important, the visitor can't tell what to click first.</p>
+        </div>
+        <div class="cl-pair cl-pair--mobile">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/intro-mobile-before.jpg" alt="Homepage introduction on mobile, before: blue buttons with arrows" data-ph="images/lawand/intro-mobile-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/intro-mobile-after.jpg" alt="Homepage introduction on mobile, after: green outline buttons from the new system" data-ph="images/lawand/intro-mobile-after.jpg" /></figure>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>Company in numbers</h3>
+          <p>A tall brown band became a compact light card, left-aligned like the rest of the site. On mobile the numbers moved from one long column into two, so the block got much shorter.</p>
+        </div>
+        <div class="cl-pair cl-pair--mobile">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/numbers-mobile-before.jpg" alt="Company in numbers on mobile, before: one tall brown column" data-ph="images/lawand/numbers-mobile-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/numbers-mobile-after.jpg" alt="Company in numbers on mobile, after: a compact light blue card in two columns" data-ph="images/lawand/numbers-mobile-after.jpg" /></figure>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>Contact details first</h3>
+          <p>The email and phone number used to be the smallest things in their own cards. Now the label is small, the value is big, and <strong>tapping it starts a call or opens an email</strong>.</p>
+        </div>
+        <div class="cl-pair cl-pair--mobile">
+          <figure class="cl-pair__item"><span class="cl-tag">Before</span><img src="images/lawand/contact-mobile-before.jpg" alt="Contact page on mobile, before" data-ph="images/lawand/contact-mobile-before.jpg" /></figure>
+          <figure class="cl-pair__item"><span class="cl-tag">After</span><img src="images/lawand/contact-mobile-after.jpg" alt="Contact page on mobile, after: three compact tiles with the value as the biggest element" data-ph="images/lawand/contact-mobile-after.jpg" /></figure>
+        </div>
+      </article>
+
+      <article class="cl-decision">
+        <div class="cl-decision__text">
+          <h3>A seasonal photo that runs itself</h3>
+          <p>The client wanted the homepage photo to follow the seasons. A small script switches it by month inside a fixed 3:2 frame, so the page never jumps and nobody has to touch it.</p>
+        </div>
+        <div class="cl-seasons">
+          <figure><img src="images/lawand/season-spring.jpg" alt="Spring photo: blue liverwort flowers among dry leaves" /><figcaption>March to May</figcaption></figure>
+          <figure><img src="images/lawand/season-summer.jpg" alt="Summer photo: a lake seen from a green hillside" /><figcaption>June to August</figcaption></figure>
+          <figure><img src="images/lawand/season-autumn.jpg" alt="Autumn photo: golden trees on a dry meadow" /><figcaption>September to November</figcaption></figure>
+          <figure><img src="images/lawand/season-winter.jpg" alt="Winter photo: a wooden hut on stilts in a frosty reed bed" /><figcaption>December to February</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="cl-decision cl-decision--wide">
+        <div class="cl-decision__text">
+          <h3>Editable, not just fixed</h3>
+          <p>My first fixes were custom HTML: quick and precise, but only editable in code. In the second round I moved the text into native WordPress blocks. It looks pixel-identical, and the client can now edit it.</p>
+        </div>
+      </article>
+
+      <div class="cl-also">
+        <h3>Also done</h3>
+        <ul>
+          <li><strong>One form instead of two:</strong> every "Request a quote" button now leads to the contact form, in both languages</li>
+          <li><strong>English version rewritten by hand:</strong> professional industry English instead of machine translation</li>
+          <li><strong>19 new photos</strong> on the Services page, each with a documented source</li>
+          <li><strong>The logo cleaned up:</strong> same shapes and colours, smoother lines and better type. I didn't design it, I improved it.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 11. Results ===== -->
+  <section class="cl-section cl-section--dark">
+    <div class="cl-wrap">
+      <p class="eyebrow">Outcome</p>
+      <h2>Results</h2>
+      <div class="cl-stats">
+        <div class="cl-stat"><span class="cl-stat__num">124</span><span class="cl-stat__label">requests handled</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">2</span><span class="cl-stat__label">languages</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">42%</span><span class="cl-stat__label">shorter homepage</span></div>
+      </div>
+      <ul class="cl-results">
+        <li>6 button styles <svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg> 3 levels</li>
+        <li>13 font sizes <svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg> one fixed type scale</li>
+        <li>70–140 px spacing <svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg> one 100 px rhythm</li>
+        <li>Every button and text meets WCAG AA contrast</li>
+        <li>2 forms <svg class="cl-arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h15M12 1l4 4-4 4"/></svg> 1</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 12–13. Learnings + hindsight ===== -->
+  <section class="cl-section">
+    <div class="cl-wrap cl-reflect">
+      <div>
+        <p class="eyebrow">Reflection</p>
+        <h2>Key learnings</h2>
+        <div class="cl-learn">
+          <p><strong>Consistency beats new ideas.</strong> This wasn't a redesign. Most of the work was one button system, one spacing rule, one way of doing things on every page.</p>
+          <p><strong>Constraints are part of the brief.</strong> The grant, the missing admin access and the empty developer seat after handover shaped the result more than my own taste did.</p>
+          <p><strong>Test on the real thing.</strong> Mockups lie a little. The live page, on real screen sizes, showed problems no mockup did.</p>
+          <p><strong>Fixing isn't faster than building.</strong> I expected an existing site to mean less work. It doesn't, necessarily. Untangling someone else's code while the site stays live can take as long as starting fresh, or longer. The speed depends on what's under the surface, not on how much is already there.</p>
+        </div>
+      </div>
+      <div class="cl-hindsight">
+        <h2>In hindsight</h2>
+        <p>I thought that with an audit in hand, the fixes would be obvious. They weren't. The audit showed what was wrong with the site, but not what the client wanted from it.</p>
+        <p>Next time I'd start with a proper kickoff conversation, as if we were building from scratch: their wishes, their expectations, their requests. A lot of what we did in the end wasn't in the audit at all, like informal address across the whole site, new photos and a cleaned-up logo. With that conversation first, we could have built the site they wanted right from the start.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Case study nav ===== -->
+  <div class="container cs-nav-wrap">
+    <nav class="cs-nav">
+      <a class="text-link" href="index.html">← Back to all projects</a>
+      <a class="cs-nav__next" href="case-study-square-one.html">Next project: Square 1 →</a>
+    </nav>
+  </div>
+
+  <!-- Mobil navigáció overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu__close" id="mobile-menu-close" aria-label="Menü bezárása"></button>
+    <a href="index.html#work">Case Studies</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+
+  <script src="placeholder.js"></script>
 </body>
 </html>
