@@ -3438,3 +3438,4 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 .cl-seasons figure { margin: 0; }
 .cl-seasons img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow-sm); }
 .cl-seasons figcaption { margin-top: 6px; font-size: var(--fs-meta); color: var(--ink-soft); font-weight: 700; }
+body.cs-lawand .cl-story strong { color: var(--ink); font-weight: 700; }
