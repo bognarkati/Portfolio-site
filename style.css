@@ -3242,3 +3242,13 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
 .cl-finding { background: var(--surface); border-radius: var(--radius); padding: 24px; border-left: 4px solid var(--accent-2); }
 .cl-finding p { margin: 0; }
 @media (max-width: 690px) { .cl-findings { grid-template-columns: 1fr; } }
+/* LAWAND hero: cím, egy mondat, nagy előtte-utána kép, alatta az adatok */
+.cl-hero { background: linear-gradient(var(--bg-soft) 0 62%, var(--bg) 62%); padding-top: 96px; }
+.cl-hero__title { font-size: clamp(2.8rem, 7vw, 5rem); margin-bottom: 20px; }
+.cl-hero__sub { font-size: var(--fs-lead); line-height: var(--lh-snug); max-width: 760px; margin: 0 0 48px; color: var(--ink-soft); }
+.cl-ba--hero { box-shadow: 0 30px 80px rgba(34, 34, 34, 0.18); margin-bottom: 64px; }
+@media (max-width: 690px) {
+  .cl-hero { padding-top: 48px; background: linear-gradient(var(--bg-soft) 0 55%, var(--bg) 55%); }
+  .cl-hero__sub { margin-bottom: 32px; }
+  .cl-ba--hero { margin-bottom: 40px; }
+}
