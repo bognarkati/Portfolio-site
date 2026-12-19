@@ -3226,3 +3226,13 @@ body.cs-lawand .cs-nav-wrap { margin: 0 auto; }
 body.cs-lawand .cl-section--dark .eyebrow { color: #eff4f9; }
 .cl-section .cl-caption { margin: 24px 0 0; }
 .cl-section .cl-intro { margin-bottom: 40px; }
+
+/* LAWAND: a csúszka a képek valódi arányát veszi át, így semmi nem vágódik le */
+.cl-ba, .cl-ba--hero { aspect-ratio: var(--ar, 16 / 10); }
+.cl-ba img { object-fit: contain; background: var(--surface); }
+/* Fattyúsor ellen: a böngésző kiegyensúlyozza a sorokat */
+body.cs-lawand p, body.cs-lawand li, body.cs-lawand dd { text-wrap: pretty; }
+body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat__label { text-wrap: balance; }
+@media (max-width: 690px) {
+  .cl-ba, .cl-ba--hero { aspect-ratio: var(--ar, 4 / 5); }
+}
