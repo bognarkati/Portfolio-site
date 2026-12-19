@@ -3428,3 +3428,8 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 @media (max-width: 690px) { .cl-gaprow__segs span { width: auto !important; flex: var(--f, 1); } }
 @media (max-width: 690px) { .cl-gaprow__segs span { flex: none; width: calc(var(--f) * 0.55px) !important; } }
 .cl-systile__note--last { margin-bottom: 0; }
+/* Címke a kép fölött, hogy ne takarjon ki semmit */
+.cl-pair__item { overflow: visible; background: none; box-shadow: none; border-radius: 0; }
+.cl-pair__item .cl-tag { position: static; display: inline-block; margin: 0 0 10px; }
+.cl-pair__item img, .cl-pair__item .ph { border-radius: 12px; box-shadow: var(--shadow-sm); background: var(--surface); }
+.cl-pair--mobile { max-width: 640px; }
