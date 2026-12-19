@@ -3548,3 +3548,9 @@ body.cs-lawand .cl-mock__browser img { min-height: 0; height: auto; }
   body.cs-lawand .cl-mock__screen::before { font-size: 10px; top: 6px; left: 16px; }
   body.cs-lawand .cl-mock__phone::before { top: 14px; height: 12px; }
 }
+
+/* LAWAND: "See it live" buttons all the same width */
+body.cs-lawand .cl-live__links { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+body.cs-lawand .cl-live__links li { display: flex; }
+body.cs-lawand .cl-live__links a { width: 100%; justify-content: center; }
+@media (max-width: 900px) { body.cs-lawand .cl-live__links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
