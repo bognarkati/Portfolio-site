@@ -3534,3 +3534,6 @@ body.cs-lawand .cl-learn p { margin-bottom: 24px; }
   body.cs-lawand .cl-mock { margin-bottom: 0; }
   body.cs-lawand .cl-metasec { padding-top: 48px; }
 }
+
+/* Keep the site in its own light colours, even when the phone is in dark mode */
+:root { color-scheme: only light; }
