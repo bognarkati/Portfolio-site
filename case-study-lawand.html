@@ -208,54 +208,48 @@
     <div class="cl-wrap">
       <p class="eyebrow">Design system</p>
       <h2>The system</h2>
-      <p class="cl-intro">The client asked for a minimalist site: simple and easy to read. What they had was full of colours and buttons in every shade. So the design system was the first and most important thing to agree on: type and sizes, colours and accents, and one set of buttons.</p>
+      <p class="cl-intro">The client asked for a minimal site. What they had was full of colours and buttons. <strong>So the design system was the first thing I agreed with them, before touching any page.</strong></p>
 
-      <div class="cl-sys">
-        <div class="cl-sys__text">
-          <h3>Colours, and what they're for</h3>
-          <p>In all my work I use colours found in nature, never pure white or pure black. Every colour is mixed from something real. Here that was the logo itself, with its earth, leaf and water, which suits a firm that works for the environment.</p>
+      <div class="cl-sysgrid">
+        <div class="cl-systile cl-systile--wide">
+          <p class="cl-systile__big">Colours from nature, never pure white or black</p>
+          <p class="cl-systile__note">Every colour is mixed from the logo: the earth, the leaf and the water.</p>
+          <ul class="cl-dots">
+            <li><span style="background:#3b6c4a"></span><b>Leaf green</b><small>Actions</small></li>
+            <li><span style="background:#5277a5"></span><b>Water blue</b><small>Highlights</small></li>
+            <li><span style="background:#eff4f9"></span><b>Light water</b><small>Cards</small></li>
+            <li><span style="background:#fdfcfa"></span><b>Earth white</b><small>Background</small></li>
+            <li><span style="background:#222222"></span><b>Near-black</b><small>Text</small></li>
+          </ul>
         </div>
-        <ul class="cl-swatches">
-          <li><span class="cl-swatch" style="background:#3B6C4A"></span><strong>Green #3B6C4A</strong><span>From the leaf. Actions only: buttons, links</span></li>
-          <li><span class="cl-swatch" style="background:#5277A5"></span><strong>Dark blue #5277A5</strong><span>From the water. Highlighted tiles, like the contact details</span></li>
-          <li><span class="cl-swatch" style="background:#EFF4F9"></span><strong>Light blue #EFF4F9</strong><span>From the water. Cards and bands</span></li>
-          <li><span class="cl-swatch" style="background:#FDFCFA"></span><strong>Off-white #FDFCFA</strong><span>A light tint of the earth brown. Background, without the glare</span></li>
-          <li><span class="cl-swatch" style="background:#222222"></span><strong>Near-black #222222</strong><span>Text, softer than pure black</span></li>
-        </ul>
-      </div>
 
-      <div class="cl-sys">
-        <div class="cl-sys__text">
-          <h3>Type</h3>
-          <p>Two heading sizes, 36 and 30 px. Body text 18 px. Everything left-aligned, headings too.</p>
+        <div class="cl-systile">
+          <p class="cl-systile__big">2 heading sizes</p>
+          <p class="cl-systile__note">Instead of 13 font sizes. Everything left-aligned.</p>
+          <div class="cl-type">
+            <p class="cl-type__h1">Heading 36</p>
+            <p class="cl-type__h2">Section 30</p>
+            <p class="cl-type__body">Body text 18</p>
+          </div>
         </div>
-        <div class="cl-type">
-          <p class="cl-type__h1">Heading 36</p>
-          <p class="cl-type__h2">Section heading 30</p>
-          <p class="cl-type__body">Body text 18 px, line height 1.6, left-aligned.</p>
-        </div>
-      </div>
 
-      <div class="cl-sys">
-        <div class="cl-sys__text">
-          <h3>Buttons</h3>
-          <p>Three levels, one colour. All 48 px tall, 12 px corners, no arrows. Contrast meets WCAG AA.</p>
+        <div class="cl-systile">
+          <p class="cl-systile__big">3 button levels, 1 colour</p>
+          <p class="cl-systile__note">Only one filled button per section. No arrows.</p>
+          <div class="cl-btns">
+            <span class="cl-btn cl-btn--primary">Primary</span>
+            <span class="cl-btn cl-btn--secondary">Secondary</span>
+            <span class="cl-btn cl-btn--tertiary">Tertiary</span>
+          </div>
         </div>
-        <div class="cl-btns">
-          <div><span class="cl-btn cl-btn--primary">Request a quote</span><small>Primary: filled green, at most one per section</small></div>
-          <div><span class="cl-btn cl-btn--secondary">About us</span><small>Secondary: green outline</small></div>
-          <div><span class="cl-btn cl-btn--tertiary">Details</span><small>Tertiary: text link</small></div>
-        </div>
-      </div>
 
-      <div class="cl-sys">
-        <div class="cl-sys__text">
-          <h3>Spacing</h3>
-          <p>100 px between sections, 48 px on mobile. Set in one place, used on every page.</p>
-        </div>
-        <div class="cl-space">
-          <div class="cl-space__row"><span class="cl-space__bar" style="width:100px"></span>100 px desktop</div>
-          <div class="cl-space__row"><span class="cl-space__bar" style="width:48px"></span>48 px mobile</div>
+        <div class="cl-systile cl-systile--wide">
+          <p class="cl-systile__big">1 spacing rhythm</p>
+          <p class="cl-systile__note">100 px between sections on desktop, 48 px on mobile. Set in one place, used on every page.</p>
+          <div class="cl-space">
+            <div class="cl-space__row"><span class="cl-space__bar" style="width:100px"></span>Desktop</div>
+            <div class="cl-space__row"><span class="cl-space__bar" style="width:48px"></span>Mobile</div>
+          </div>
         </div>
       </div>
     </div>

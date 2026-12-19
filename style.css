@@ -3386,3 +3386,24 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 .cl-findings { display: none; }
 @media (max-width: 1000px) { .cl-annot { grid-template-columns: 1fr; } }
 @media (max-width: 690px) { .cl-old__row { grid-template-columns: 1fr 1fr; gap: 12px; } }
+
+/* The system: 4 csempe, mindegyikben egy kiemelt fő állítás + egy kis vizuális minta */
+.cl-intro strong { color: var(--ink); }
+.cl-sysgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.cl-systile { background: var(--surface); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow-sm); }
+.cl-systile--wide { grid-column: 1 / -1; }
+.cl-systile__big { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 700; line-height: 1.2; margin: 0 0 8px; color: var(--ink); }
+.cl-systile__note { color: var(--ink-soft); margin: 0 0 24px; }
+.cl-dots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.cl-dots li { display: flex; flex-direction: column; gap: 4px; }
+.cl-dots span { display: block; width: 100%; aspect-ratio: 2 / 1; border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(34,34,34,0.12); margin-bottom: 8px; }
+.cl-dots b { font-size: var(--fs-small); }
+.cl-dots small { color: var(--ink-soft); font-size: var(--fs-meta); }
+.cl-systile .cl-type p { margin: 0 0 4px; }
+.cl-systile .cl-btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cl-systile .cl-btn { min-width: 0; }
+@media (max-width: 690px) {
+  .cl-sysgrid { grid-template-columns: 1fr; }
+  .cl-systile { padding: 24px; }
+  .cl-dots { grid-template-columns: repeat(3, 1fr); }
+}
