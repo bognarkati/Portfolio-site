@@ -3439,3 +3439,19 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 .cl-seasons img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow-sm); }
 .cl-seasons figcaption { margin-top: 6px; font-size: var(--fs-meta); color: var(--ink-soft); font-weight: 700; }
 body.cs-lawand .cl-story strong { color: var(--ink); font-weight: 700; }
+
+/* Nyíl: rajzolt SVG, a szöveg közepére igazítva (a betűkészlet nyila lecsúszott) */
+.cl-arr { display: inline-block; width: 1.1em; height: 0.7em; vertical-align: 0.05em; margin: 0 0.35em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Options: soronként címke, a kérdés, nyíl, a döntés kiemelve */
+.cl-opts { list-style: none; margin: 0 0 32px; padding: 0; max-width: 900px; }
+.cl-opts li { display: grid; grid-template-columns: 250px auto auto 1fr; align-items: center; gap: 0 4px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.cl-opts li:first-child { border-top: 1px solid var(--line); }
+.cl-opts__label { font-weight: 700; }
+.cl-opts__q { color: var(--ink-soft); }
+.cl-opts .cl-arr { color: var(--accent); }
+.cl-opts__a { color: var(--accent); }
+@media (max-width: 900px) {
+  .cl-opts li { grid-template-columns: 1fr; gap: 4px; }
+  .cl-opts .cl-arr { transform: rotate(90deg); margin: 2px 0; }
+}
