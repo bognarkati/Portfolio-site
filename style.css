@@ -3471,3 +3471,24 @@ body.cs-lawand .cl-story strong { color: var(--ink); font-weight: 700; }
   .cl-meta > div:last-child { grid-column: 1 / -1; padding-left: 0; }
 }
 .cl-meta dd { text-wrap: balance; }
+
+/* ===== LAWAND type scale: 8 sizes only =====
+   display 80/44 · number 54/36 · h2 38/29 · lead 24 · h3 20 · body 17 · small 15 · tiny 13
+   (cl-type__* and cl-btn are specimens of the client's own system, left as they are) */
+body.cs-lawand { --t-display: clamp(2.75rem, 6vw, 5rem); --t-body: 17px; --t-small: 15px; --t-tiny: 13px; }
+body.cs-lawand .cl-req__num { font-size: var(--t-display); }
+body.cs-lawand .cl-systile__big,
+body.cs-lawand .cl-live__title { font-size: 24px; }
+body.cs-lawand p, body.cs-lawand li, body.cs-lawand dd,
+body.cs-lawand .cl-intro, body.cs-lawand .cl-results li,
+body.cs-lawand .cl-live__links a { font-size: var(--t-body); }
+body.cs-lawand .cl-hero__sub, body.cs-lawand .cl-lead { font-size: 24px; }
+body.cs-lawand figcaption, body.cs-lawand .cl-caption,
+body.cs-lawand .cl-live__note, body.cs-lawand .cl-live__sub,
+body.cs-lawand .cl-meta dt, body.cs-lawand .cl-dots b, body.cs-lawand .cl-marker { font-size: var(--t-small); }
+body.cs-lawand .eyebrow, body.cs-lawand .cl-tag, body.cs-lawand .cl-dots small,
+body.cs-lawand em, body.cs-lawand .cl-seasons figcaption { font-size: var(--t-tiny); }
+body.cs-lawand strong, body.cs-lawand b { font-size: inherit; }
+body.cs-lawand .cl-type__h1 { font-size: 36px; } body.cs-lawand .cl-type__h2 { font-size: 30px; } body.cs-lawand .cl-type__body { font-size: 18px; }
+body.cs-lawand .cl-story p { font-size: var(--t-body); }
+body.cs-lawand .cl-hero__title { font-size: var(--t-display); }
