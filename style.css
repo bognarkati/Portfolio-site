@@ -3304,3 +3304,7 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
   .cl-mock__screen { border-radius: 15px; padding-top: 16px; }
   .cl-mock__screen::before { font-size: 6px; top: 4px; left: 10px; }
 }
+/* Semlegesebb, világos telefonkeret (a böngészőkeret szürkéjével) */
+.cl-mock__phone { background: #e8ecef; box-shadow: 0 30px 60px rgba(34,34,34,0.16), inset 0 0 0 1px #c9d0d6; }
+.cl-mock__phone::before { background: #c9d0d6; }
+.cl-mock__phone::after { background: #c9d0d6; }
