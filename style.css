@@ -3308,3 +3308,10 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
 .cl-mock__phone { background: #e8ecef; box-shadow: 0 30px 60px rgba(34,34,34,0.16), inset 0 0 0 1px #c9d0d6; }
 .cl-mock__phone::before { background: #c9d0d6; }
 .cl-mock__phone::after { background: #c9d0d6; }
+/* Mindkét makett sötétebb, semleges palaszürke kerettel (a LAWAND szürkéje, #4D5A63) */
+.cl-mock__bar { background: #4d5a63; }
+.cl-mock__bar span { background: #7a868e; }
+.cl-mock__bar em { background: #3e4950; color: #e8ecef; }
+.cl-mock__phone { background: #4d5a63; box-shadow: 0 30px 60px rgba(34,34,34,0.22), inset 0 0 0 1px #3e4950; }
+.cl-mock__phone::before { background: #2f383e; }
+.cl-mock__phone::after { background: #3e4950; }
