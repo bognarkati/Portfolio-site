@@ -3315,3 +3315,12 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
 .cl-mock__phone { background: #4d5a63; box-shadow: 0 30px 60px rgba(34,34,34,0.22), inset 0 0 0 1px #3e4950; }
 .cl-mock__phone::before { background: #2f383e; }
 .cl-mock__phone::after { background: #3e4950; }
+/* Hero: a halványkék háttér a makettek közepéig ér, így mindkét eszköz egyformán "átlóg" rajta */
+.cl-hero { background: var(--bg-soft); padding-bottom: 0; }
+.cl-mock { margin-bottom: -140px; position: relative; z-index: 1; }
+.cl-metasec { padding: 204px 0 40px; }
+@media (max-width: 690px) {
+  .cl-mock { margin-bottom: -60px; }
+  .cl-metasec { padding: 104px 0 24px; }
+}
+.cl-hero { display: flow-root; }
