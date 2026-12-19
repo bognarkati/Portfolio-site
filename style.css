@@ -3262,3 +3262,18 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
 .cl-pair--hero { gap: 32px; margin-bottom: 64px; }
 .cl-pair--hero .cl-pair__item { box-shadow: 0 30px 80px rgba(34, 34, 34, 0.18); }
 @media (max-width: 690px) { .cl-pair--hero { gap: 16px; margin-bottom: 40px; } .cl-pair { gap: 16px; } }
+
+/* LAWAND hero makett: böngészőkeret + telefon, csak a kész oldal */
+.cl-mock { position: relative; margin: 0 0 64px; padding-right: 9%; }
+.cl-mock__browser { border-radius: 14px; overflow: hidden; background: var(--surface); box-shadow: 0 30px 80px rgba(34, 34, 34, 0.18); }
+.cl-mock__bar { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px; background: #e8ecef; }
+.cl-mock__bar span { width: 11px; height: 11px; border-radius: 50%; background: #c9d0d6; }
+.cl-mock__bar em { margin-left: 16px; font-style: normal; font-size: 13px; color: var(--ink-soft); background: #fdfcfa; border-radius: 6px; padding: 2px 12px; }
+.cl-mock__browser img, .cl-mock__browser .ph { display: block; width: 100%; height: auto; min-height: 200px; }
+.cl-mock__phone { position: absolute; right: 0; bottom: -32px; width: 18%; aspect-ratio: 9 / 19; border: 8px solid #222222; border-radius: 32px; overflow: hidden; background: var(--surface); box-shadow: 0 30px 60px rgba(34, 34, 34, 0.25); }
+.cl-mock__phone img, .cl-mock__phone .ph { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.cl-decision--wide { grid-template-columns: 1fr; }
+@media (max-width: 690px) {
+  .cl-mock { padding-right: 18%; margin-bottom: 56px; }
+  .cl-mock__phone { width: 34%; border-width: 5px; border-radius: 20px; bottom: -24px; }
+}
