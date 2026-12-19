@@ -3277,3 +3277,10 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
   .cl-mock { padding-right: 18%; margin-bottom: 56px; }
   .cl-mock__phone { width: 34%; border-width: 5px; border-radius: 20px; bottom: -24px; }
 }
+.cl-mock__phone { aspect-ratio: auto; }
+.cl-mock__phone img { height: auto; }
+@media (max-width: 900px) {
+  body.cs-lawand { padding: 0; }
+  body.cs-lawand .nav { margin: 0; }
+  body.cs-lawand .cs-nav-wrap { padding: 0 24px; }
+}
