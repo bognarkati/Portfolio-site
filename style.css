@@ -3112,7 +3112,7 @@ body.cs-lawand .nav__logo, body.cs-lawand .nav__links a { color: var(--ink); }
 /* Hero */
 .cl-hero { padding: 80px 0 100px; }
 .cl-hero__title { font-size: var(--fs-display); line-height: var(--lh-tight); font-weight: 700; margin: 0 0 40px; letter-spacing: -0.02em; }
-.cl-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 0 0 40px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cl-meta { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 24px; margin: 0 0 40px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .cl-meta dt { font-size: var(--fs-meta); color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
 .cl-meta dd { margin: 0; font-weight: 700; }
 .cl-live { margin: 0 0 48px; }
