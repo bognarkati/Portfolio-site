@@ -3284,3 +3284,10 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
   body.cs-lawand .nav { margin: 0; }
   body.cs-lawand .cs-nav-wrap { padding: 0 24px; }
 }
+/* Hero makett: egymás mellett, átfedés nélkül */
+.cl-mock { display: grid; grid-template-columns: 1fr 22%; gap: 32px; align-items: end; padding-right: 0; }
+.cl-mock__phone { position: static; width: auto; }
+@media (max-width: 690px) {
+  .cl-mock { grid-template-columns: 1fr 28%; gap: 12px; padding-right: 0; margin-bottom: 40px; }
+  .cl-mock__phone { width: auto; }
+}
