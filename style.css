@@ -3456,3 +3456,4 @@ body.cs-lawand .cl-story strong { color: var(--ink); font-weight: 700; }
   .cl-opts li { grid-template-columns: 1fr; gap: 4px; }
   .cl-opts .cl-arr { transform: rotate(90deg); margin: 2px 0; }
 }
+.cl-decision__text p { max-width: 70ch; }
