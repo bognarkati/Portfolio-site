@@ -3526,3 +3526,14 @@ body.cs-lawand .cl-learn p { margin-bottom: 24px; }
   body.cs-lawand .cl-meta > div:nth-child(even) { padding-left: 16px; }
   body.cs-lawand .cl-results li { padding: 8px 16px; }
 }
+
+/* LAWAND: mobile hero — background holds the mockups fully, smaller intro text */
+@media (max-width: 900px) {
+  body.cs-lawand .cl-hero { background: var(--bg-soft); padding-bottom: 48px; display: flow-root; }
+  body.cs-lawand .cl-hero__sub { font-size: 20px; }
+  body.cs-lawand .cl-mock { margin-bottom: 0; }
+  body.cs-lawand .cl-metasec { padding-top: 48px; }
+}
+
+/* Keep the site in its own light colours, even when the phone is in dark mode */
+:root { color-scheme: only light; }
