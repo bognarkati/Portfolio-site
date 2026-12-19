@@ -3433,3 +3433,8 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 .cl-pair__item .cl-tag { position: static; display: inline-block; margin: 0 0 10px; }
 .cl-pair__item img, .cl-pair__item .ph { border-radius: 12px; box-shadow: var(--shadow-sm); background: var(--surface); }
 .cl-pair--mobile { max-width: 640px; }
+/* Évszakos képek: négy 3:2 kép rácsban, hónapokkal */
+.cl-seasons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cl-seasons figure { margin: 0; }
+.cl-seasons img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow-sm); }
+.cl-seasons figcaption { margin-top: 6px; font-size: var(--fs-meta); color: var(--ink-soft); font-weight: 700; }
