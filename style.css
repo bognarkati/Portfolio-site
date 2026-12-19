@@ -3337,3 +3337,4 @@ body.cs-lawand .cl-live__links a:hover { background: var(--accent); color: #fdfc
 body.cs-lawand .cl-live__links a { padding: 0 16px; }
 .cl-live__links { justify-content: flex-end; }
 @media (max-width: 900px) { .cl-live { grid-template-columns: 1fr; } .cl-live__links { justify-content: flex-start; } }
+.cl-finding { border-left: 0; }
