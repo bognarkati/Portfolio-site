@@ -104,6 +104,15 @@
       <h2>How I got here</h2>
       <p>LAWAND got a new WordPress site through a grant programme. Another contractor built it in summer 2026, from a template. It worked, but it wasn't what the client had asked for, and every page looked a little different.</p>
       <p>My design mentor, Gordon Kristóf Dér, brought me in. First I wrote a UX audit of the site. It went to the original contractor, who fixed a few points, but the core problems stayed. So the fixes came to me. Gordon stayed on as my supervisor the whole time, so whenever I got stuck or a decision felt too big, I had someone to check it with.</p>
+      <figure class="cl-old">
+        <div class="cl-old__row">
+          <img src="images/lawand/old-home.jpg" alt="The homepage as delivered" data-ph="images/lawand/old-home.jpg" />
+          <img src="images/lawand/old-about.jpg" alt="The About page as delivered" data-ph="images/lawand/old-about.jpg" />
+          <img src="images/lawand/old-contact.jpg" alt="The Contact page as delivered" data-ph="images/lawand/old-contact.jpg" />
+          <img src="images/lawand/old-career.jpg" alt="The Career page as delivered" data-ph="images/lawand/old-career.jpg" />
+        </div>
+        <figcaption>The site as delivered, summer 2026: Home, About, Contact, Career.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -118,23 +127,17 @@
         <div class="cl-stat"><span class="cl-stat__num">13</span><span class="cl-stat__label">different font sizes on the homepage</span></div>
         <div class="cl-stat"><span class="cl-stat__num">≈ 9</span><span class="cl-stat__label">screens of scrolling on a homepage the brief asked to keep short</span></div>
       </div>
-      <div class="cl-findings">
-        <div class="cl-finding">
-          <h3>Not what they asked for</h3>
-          <p>The brief asked for a simple, minimal site. The template won: sections, menu items and statistics nobody had asked for.</p>
-        </div>
-        <div class="cl-finding">
-          <h3>No hierarchy</h3>
-          <p>The main heading was 40 px, the section headings 38 px. Some numbers were bigger than the title. Nothing told the eye where to start.</p>
-        </div>
-        <div class="cl-finding">
-          <h3>Buttons without a system</h3>
-          <p>No clear primary or secondary button. Colours, hover effects and arrows changed from button to button.</p>
-        </div>
-        <div class="cl-finding">
-          <h3>Hard to read</h3>
-          <p>Text placed straight on photos, pale grey on near-white, below the WCAG AA contrast ratio. On mobile, lines broke with a single word left alone.</p>
-        </div>
+      <div class="cl-annot">
+        <figure class="cl-annot__img">
+          <img src="images/lawand/audit-home.jpg" alt="The homepage as delivered, with the four main audit findings marked" data-ph="images/lawand/audit-home.jpg" />
+          <span class="cl-marker cl-marker--pin" style="left:50%;top:79%">1</span><span class="cl-marker cl-marker--pin" style="left:50%;top:6%">2</span><span class="cl-marker cl-marker--pin" style="left:5%;top:71%">3</span><span class="cl-marker cl-marker--pin" style="left:5%;top:31%">4</span>
+        </figure>
+        <ol class="cl-annot__list">
+          <li class="cl-finding"><span class="cl-marker">1</span><div><h3>Not what they asked for</h3><p>The brief asked for a simple, minimal site. The template won: sections, menu items and statistics nobody had asked for.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">2</span><div><h3>No hierarchy</h3><p>The main heading was 40 px, the section headings 38 px. Some numbers were bigger than the title. Nothing told the eye where to start.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">3</span><div><h3>Buttons without a system</h3><p>No clear primary or secondary button. Colours, hover effects and arrows changed from button to button.</p></div></li>
+          <li class="cl-finding"><span class="cl-marker">4</span><div><h3>Hard to read</h3><p>Text placed straight on photos, pale grey on near-white, below the WCAG AA contrast ratio. On mobile, lines broke with a single word left alone.</p></div></li>
+        </ol>
       </div>
       <p class="cl-caption">And on the contact page, the email address was the smallest thing on the screen.</p>
     </div>
@@ -147,22 +150,18 @@
       <h2>Whose needs mattered</h2>
       <div class="cl-needs">
         <div class="cl-need">
-          <span class="cl-need__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
           <h3>The client</h3>
           <p>One consistent site that still feels like theirs.</p>
         </div>
         <div class="cl-need">
-          <span class="cl-need__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
           <h3>Visitors</h3>
           <p>See what LAWAND does and how to reach them, fast.</p>
         </div>
         <div class="cl-need">
-          <span class="cl-need__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
           <h3>The grant</h3>
           <p>The site was grant-funded, so the pages it delivered had to stay.</p>
         </div>
         <div class="cl-need">
-          <span class="cl-need__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span>
           <h3>Whoever edits it next</h3>
           <p>There's no developer at the company. Texts and images must be editable without touching code.</p>
         </div>

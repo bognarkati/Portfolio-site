@@ -3368,3 +3368,21 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
   .cl-need { padding: 0; border-left: 0; }
   .cl-req__list li { font-size: 1.05rem; padding: 14px 0; }
 }
+
+/* A régi oldal képei a háttér szakaszban */
+.cl-old { margin: 40px 0 0; }
+.cl-old__row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.cl-old__row img, .cl-old__row .ph { width: 100%; aspect-ratio: 600 / 780; object-fit: cover; object-position: top; border-radius: 10px; box-shadow: var(--shadow-sm); border: 1px solid var(--line); }
+.cl-old figcaption { margin-top: 12px; font-size: var(--fs-small); color: var(--ink-soft); }
+
+/* Audit: megjelölt képernyőkép + számozott megállapítások */
+.cl-annot { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-top: 40px; }
+.cl-annot__img { position: relative; margin: 0; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.cl-annot__img img { display: block; width: 100%; height: auto; }
+.cl-annot__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.cl-annot__list .cl-finding { display: grid; grid-template-columns: 36px 1fr; gap: 16px; align-items: start; }
+.cl-marker { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #5277a5; color: #fdfcfa; font-weight: 700; font-size: 15px; }
+.cl-marker--pin { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 4px rgba(253,252,250,0.9), 0 6px 14px rgba(34,34,34,0.3); }
+.cl-findings { display: none; }
+@media (max-width: 1000px) { .cl-annot { grid-template-columns: 1fr; } }
+@media (max-width: 690px) { .cl-old__row { grid-template-columns: 1fr 1fr; gap: 12px; } }
