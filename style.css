@@ -3338,3 +3338,33 @@ body.cs-lawand .cl-live__links a { padding: 0 16px; }
 .cl-live__links { justify-content: flex-end; }
 @media (max-width: 900px) { .cl-live { grid-template-columns: 1fr; } .cl-live__links { justify-content: flex-start; } }
 .cl-finding { border-left: 0; }
+
+/* Whose needs mattered: ikon + cím + szöveg, kártya nélkül, vékony elválasztókkal */
+.cl-needs { display: grid; grid-template-columns: repeat(4, 1fr); }
+.cl-need { padding: 8px 28px; border-left: 1px solid var(--line); }
+.cl-need:first-child { padding-left: 0; border-left: 0; }
+.cl-need__icon { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: var(--bg-soft); margin-bottom: 20px; }
+.cl-need__icon svg { width: 24px; height: 24px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cl-need h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.cl-need p { margin: 0; color: var(--ink-soft); }
+
+/* Requests: nagy szám bal oldalt, számozott lista jobb oldalt */
+.cl-req { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: center; }
+.cl-req__num { font-size: clamp(5rem, 12vw, 8.5rem); font-weight: 700; line-height: 0.9; color: var(--accent-2); margin: 8px 0 8px; letter-spacing: -0.03em; }
+body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
+.cl-req__sub { color: var(--ink-soft); margin: 0; }
+.cl-req__list { list-style: none; counter-reset: req; margin: 0; padding: 0; }
+.cl-req__list li { counter-increment: req; display: grid; grid-template-columns: 48px 1fr; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #d7e1ec; font-size: 1.2rem; font-weight: 700; }
+.cl-req__list li:first-child { border-top: 1px solid #d7e1ec; }
+.cl-req__list li::before { content: counter(req, decimal-leading-zero); font-size: var(--fs-small); color: var(--accent); font-weight: 700; }
+
+@media (max-width: 1000px) {
+  .cl-needs { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .cl-need:nth-child(3) { padding-left: 0; border-left: 0; }
+  .cl-req { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 690px) {
+  .cl-needs { grid-template-columns: 1fr; row-gap: 32px; }
+  .cl-need { padding: 0; border-left: 0; }
+  .cl-req__list li { font-size: 1.05rem; padding: 14px 0; }
+}
