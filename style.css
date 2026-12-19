@@ -3236,3 +3236,10 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
 @media (max-width: 690px) {
   .cl-ba, .cl-ba--hero { aspect-ratio: var(--ar, 4 / 5); }
 }
+.cl-section--tight { padding-top: 0; }
+.cl-story { max-width: 820px; }
+.cl-story p { font-size: 1.125rem; }
+.cl-findings { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+.cl-finding { background: var(--surface); border-radius: var(--radius); padding: 24px; border-left: 4px solid var(--accent-2); }
+.cl-finding p { margin: 0; }
+@media (max-width: 690px) { .cl-findings { grid-template-columns: 1fr; } }

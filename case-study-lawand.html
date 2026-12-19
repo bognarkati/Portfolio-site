@@ -41,7 +41,7 @@
         <div><dt>Project</dt><dd>UX audit and website fixes</dd></div>
         <div><dt>Year</dt><dd>2026</dd></div>
         <div><dt>Industry</dt><dd>Environmental engineering</dd></div>
-        <div><dt>Tools</dt><dd>WordPress, Figma, CSS</dd></div>
+        <div><dt>Supervisor</dt><dd>Gordon Kristóf Dér</dd></div>
       </dl>
 
       <div class="cl-live">
@@ -83,17 +83,46 @@
     </div>
   </section>
 
-  <!-- ===== 3. Problem in numbers ===== -->
+  <!-- ===== 2b. Background ===== -->
+  <section class="cl-section cl-section--tight">
+    <div class="cl-wrap cl-story">
+      <p class="eyebrow">Background</p>
+      <h2>How I got here</h2>
+      <p>LAWAND got a new WordPress site through a grant programme. Another contractor built it in summer 2026, from a template. It worked, but it wasn't what the client had asked for, and every page looked a little different.</p>
+      <p>My design mentor, Gordon Kristóf Dér, brought me in. First I wrote a UX audit of the site. Then the fixes came to me too. Gordon stayed on as my supervisor the whole time, so whenever I got stuck or a decision felt too big, I had someone to check it with.</p>
+    </div>
+  </section>
+
+  <!-- ===== 3. Audit ===== -->
   <section class="cl-section cl-section--soft">
     <div class="cl-wrap">
-      <p class="eyebrow">The problem</p>
-      <h2>The problem in numbers</h2>
+      <p class="eyebrow">The audit</p>
+      <h2>What the audit found</h2>
+      <p class="cl-intro">I compared the live site with the client's own brief, then went through it against Nielsen's 10 usability heuristics and the WCAG 2.2 AA contrast rules, on desktop and mobile. Every finding had the same three parts: what was asked, what we see, what should change. Each one got a priority.</p>
       <div class="cl-stats">
-        <div class="cl-stat"><span class="cl-stat__num">6</span><span class="cl-stat__label">button styles</span></div>
-        <div class="cl-stat"><span class="cl-stat__num">4</span><span class="cl-stat__label">heading sizes</span></div>
-        <div class="cl-stat"><span class="cl-stat__num">70–140 px</span><span class="cl-stat__label">gaps between sections, at random</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">34</span><span class="cl-stat__label">findings, 17 of them high priority</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">13</span><span class="cl-stat__label">different font sizes on the homepage</span></div>
+        <div class="cl-stat"><span class="cl-stat__num">≈ 9</span><span class="cl-stat__label">screens of scrolling on a homepage the brief asked to keep short</span></div>
       </div>
-      <p class="cl-caption">On the contact page, the email address was the smallest thing on the screen.</p>
+      <div class="cl-findings">
+        <div class="cl-finding">
+          <h3>Not what they asked for</h3>
+          <p>The brief asked for a simple, minimal site. The template won: sections, menu items and statistics nobody had asked for.</p>
+        </div>
+        <div class="cl-finding">
+          <h3>No hierarchy</h3>
+          <p>The main heading was 40 px, the section headings 38 px. Some numbers were bigger than the title. Nothing told the eye where to start.</p>
+        </div>
+        <div class="cl-finding">
+          <h3>Buttons without a system</h3>
+          <p>No clear primary or secondary button. Colours, hover effects and arrows changed from button to button.</p>
+        </div>
+        <div class="cl-finding">
+          <h3>Hard to read</h3>
+          <p>Text placed straight on photos, pale grey on near-white, below the WCAG AA contrast ratio. On mobile, lines broke with a single word left alone.</p>
+        </div>
+      </div>
+      <p class="cl-caption">And on the contact page, the email address was the smallest thing on the screen.</p>
     </div>
   </section>
 
@@ -321,7 +350,7 @@
       </div>
       <ul class="cl-results">
         <li>6 button styles → 3 levels</li>
-        <li>4 heading sizes → 2</li>
+        <li>13 font sizes → one fixed type scale</li>
         <li>70–140 px spacing → one 100 px rhythm</li>
         <li>Every button and text meets WCAG AA contrast</li>
         <li>2 forms → 1</li>
