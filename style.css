@@ -3291,3 +3291,16 @@ body.cs-lawand h1, body.cs-lawand h2, body.cs-lawand h3, body.cs-lawand .cl-stat
   .cl-mock { grid-template-columns: 1fr 28%; gap: 12px; padding-right: 0; margin-bottom: 40px; }
   .cl-mock__phone { width: auto; }
 }
+/* Valódi telefon-makett: keret, kamera-sziget, oldalgombok, állapotsor */
+.cl-mock__phone { position: relative; overflow: visible; border: 0; padding: 10px; border-radius: 38px; background: #1f2326; box-shadow: 0 30px 60px rgba(34,34,34,0.28), inset 0 0 0 2px #3a4045; }
+.cl-mock__phone::before { content: ""; position: absolute; top: 18px; left: 50%; width: 30%; height: 16px; margin-left: -15%; border-radius: 10px; background: #1f2326; z-index: 3; }
+.cl-mock__phone::after { content: ""; position: absolute; right: -3px; top: 22%; width: 3px; height: 12%; border-radius: 0 2px 2px 0; background: #3a4045; }
+.cl-mock__screen { border-radius: 28px; overflow: hidden; background: var(--surface); padding-top: 34px; position: relative; }
+.cl-mock__screen::before { content: "9:41"; position: absolute; top: 9px; left: 22px; font-size: 12px; font-weight: 700; color: var(--ink); }
+.cl-mock__screen img, .cl-mock__screen .ph { display: block; width: 100%; height: auto; }
+@media (max-width: 690px) {
+  .cl-mock__phone { padding: 5px; border-radius: 20px; }
+  .cl-mock__phone::before { top: 9px; height: 8px; }
+  .cl-mock__screen { border-radius: 15px; padding-top: 16px; }
+  .cl-mock__screen::before { font-size: 6px; top: 4px; left: 10px; }
+}
