@@ -3407,3 +3407,13 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
   .cl-systile { padding: 24px; }
   .cl-dots { grid-template-columns: repeat(3, 1fr); }
 }
+/* Térköz-ábra: szekciók (szürke sávok) és a köztük lévő távolság, előtte és utána */
+.cl-gaps { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 640px; }
+.cl-gap__label { font-weight: 700; font-size: var(--fs-small); margin: 0 0 12px; }
+.cl-gap__stack { display: flex; flex-direction: column; }
+.cl-gap__block { display: block; height: 18px; border-radius: 6px; background: #d7dde2; }
+.cl-gap__space { position: relative; display: block; border-left: 2px solid #c0392b33; margin-left: 24px; }
+.cl-gap__space em { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: var(--fs-meta); font-weight: 700; color: #a04a3a; }
+.cl-gap__stack--after .cl-gap__space { border-left-color: #3b6c4a55; }
+.cl-gap__stack--after .cl-gap__space em { color: var(--accent); }
+@media (max-width: 690px) { .cl-gaps { gap: 24px; } }
