@@ -3420,9 +3420,10 @@ body.cs-lawand .cl-req h2 { margin: 0 0 12px; }
 /* Térköz: két tömör sor, a szakaszok szélessége arányos a px értékkel */
 .cl-gaps { display: none; }
 .cl-gaprows { display: grid; gap: 10px; }
-.cl-gaprow { display: grid; grid-template-columns: 64px 1fr; align-items: center; }
+.cl-gaprow { display: grid; grid-template-columns: 76px 1fr; align-items: center; }
 .cl-gaprow__label { font-weight: 700; font-size: var(--fs-small); }
 .cl-gaprow__segs { display: flex; gap: 4px; }
 .cl-gaprow__segs span { display: flex; align-items: center; justify-content: center; height: 32px; border-radius: 6px; background: #eadad6; color: #8a3f31; font-size: var(--fs-meta); font-weight: 700; }
 .cl-gaprow--after .cl-gaprow__segs span { background: #dfe9e2; color: var(--accent); }
 @media (max-width: 690px) { .cl-gaprow__segs span { width: auto !important; flex: var(--f, 1); } }
+@media (max-width: 690px) { .cl-gaprow__segs span { flex: none; width: calc(var(--f) * 0.55px) !important; } }
